@@ -8,7 +8,7 @@ const codespacesHost = "*.app.github.dev";
 const nextConfig: NextConfig = {
   allowedDevOrigins: [codespacesHost],
   experimental: {
-    serverActions: { allowedOrigins: [codespacesHost] },
+    serverActions: { allowedOrigins: [codespacesHost, "localhost:3000"] },
   },
   cacheComponents: true,
   partialPrefetching: true,
